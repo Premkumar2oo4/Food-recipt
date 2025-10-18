@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Recipe Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="recipe-card">
+    <h1 class="title">🍽️ Interactive Recipe Book</h1>
+
+    <select id="recipeSelect">
+      <option value="">-- Select a Recipe --</option>
+    </select>
+
+    <img id="dishImage" src="" alt="" class="dish-image hidden">
+
+    <div class="info hidden">
+      <p><strong>Prep Time:</strong> <span id="prepTime"></span></p>
+      <p><strong>Servings:</strong> <span id="servings"></span></p>
+    </div>
+
+    <div class="buttons hidden">
+      <button id="toggleIngredients">Show Ingredients</button>
+      <button id="toggleSteps">Show Steps</button>
+      <button id="startCooking">Start Cooking</button>
+    </div>
+
+    <div id="ingredients" class="hidden"></div>
+    <div id="steps" class="hidden"></div>
+
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.recipe-card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 500px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 1s ease;
+}
+
+.title {
+  text-align: center;
+  color: #4b2e05;
+  margin-bottom: 15px;
+}
+
+.dish-image {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  transition: transform 0.5s ease;
+}
+
+.dish-image:hover {
+  transform: scale(1.05);
+}
+
+.info {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+button {
+  flex: 1;
+  background-color: #8b4513;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+  background-color: #a0522d;
+  transform: scale(1.05);
+}
+
+h2 {
+  color: #5c3a07;
+  margin: 10px 0;
+}
+
+ul li, ol li {
+  margin: 6px 0;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+ul li:hover, ol li:hover {
+  color: #b5651d;
+  transform: translateX(5px);
+}
+
+.hidden {
+  display: none;
+}
+
+.progress {
+  background: #eee;
+  border-radius: 10px;
+  height: 10px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+
+#progressBar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #ff8c00, #ff4500);
+  transition: width 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-220px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .recipe-card {
+    width: 100%;
+  }
+
+  button {
+    flex: 100%;
+  }
+}

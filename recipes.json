@@ -1,0 +1,102 @@
+{
+  "recipes": [
+    {
+      "title": "Chocolate Cake",
+      "image": "images\\chocolate.png",
+      "prepTime": "45 mins",
+      "servings": "6 people",
+      "ingredients": [
+        "2 cups all-purpose flour",
+        "1½ cups sugar",
+        "¾ cup cocoa powder",
+        "1½ tsp baking soda",
+        "2 eggs",
+        "1 cup milk"
+      ],
+      "steps": [
+        "Preheat oven to 180°C (350°F).",
+        "Mix all dry ingredients together.",
+        "Add eggs and milk, then whisk well.",
+        "Pour batter into a greased pan.",
+        "Bake for 30–35 minutes.",
+        "Let it cool and enjoy!"
+      ]
+    },
+    {
+      "title": "Veg Pizza",
+      "image": "images\\pizza.png",
+      "prepTime": "30 mins",
+      "servings": "2 people",
+      "ingredients": [
+        "1 pizza base",
+        "½ cup tomato sauce",
+        "½ cup mozzarella cheese",
+        "Sliced capsicum, onion, tomato",
+        "Oregano, chili flakes"
+      ],
+      "steps": [
+        "Spread sauce on pizza base.",
+        "Add cheese and veggies.",
+        "Sprinkle oregano and chili flakes.",
+        "Bake for 10 minutes at 200°C.",
+        "Serve hot."
+      ]
+    },
+    {
+      "title": "Pasta Alfredo",
+      "image": "images\\pazta.png",
+      "prepTime": "25 mins",
+      "servings": "3 people",
+      "ingredients": [
+        "200g pasta",
+        "1 tbsp butter",
+        "½ cup cream",
+        "¼ cup grated cheese",
+        "Salt & pepper"
+      ],
+      "steps": [
+        "Boil pasta until soft.",
+        "Melt butter and add cream.",
+        "Mix in cheese, salt, and pepper.",
+        "Add pasta and toss well.",
+        "Serve warm."
+      ]
+    },
+    {
+      "title": "Fruit Salad",
+      "image": "images\\fruit salad.png",
+      "prepTime": "10 mins",
+      "servings": "4 people",
+      "ingredients": [
+        "Apple, Banana, Grapes, Mango",
+        "2 tbsp honey",
+        "1 tsp lemon juice"
+      ],
+      "steps": [
+        "Cut fruits into small pieces.",
+        "Mix in a bowl.",
+        "Add honey and lemon juice.",
+        "Toss gently and serve chilled."
+      ]
+    },
+    {
+      "title": "Omelette",
+      "image": "images\\omlette.png",
+      "prepTime": "10 mins",
+      "servings": "1 person",
+      "ingredients": [
+        "2 eggs",
+        "Salt, pepper",
+        "1 tbsp oil",
+        "Chopped onion & chili"
+      ],
+      "steps": [
+        "Beat eggs with salt and pepper.",
+        "Add onion and chili.",
+        "Heat oil in pan.",
+        "Pour mixture and cook both sides.",
+        "Serve with toast."
+      ]
+    }
+  ]
+}
